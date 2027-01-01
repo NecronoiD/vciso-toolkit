@@ -1,0 +1,2 @@
+id,proceso,escenario,evidencia,tolerancia,responsable,estado,accion,fecha_limite,decision,revision
+R-01,Facturación,Interrupción prolongada,Simulacro de 5 horas,4 horas,Finanzas,Abierto,Proponer formación de suplente,,D-01,
