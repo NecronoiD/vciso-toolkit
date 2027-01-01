@@ -34,3 +34,16 @@ Mantén abierto el riesgo R-01 hasta que el equipo repita la prueba y documente 
 - **Cerrado** requiere evidencia de que el escenario desapareció o quedó dentro de la tolerancia acordada.
 
 Guarda actas, nombres reales y evidencias en el entorno privado de tu organización. Los ejemplos no contienen datos de clientes.
+
+## Licencias
+
+Copyright © 2027 Óscar Calvo Moldes (NecronoiD).
+
+- El código Python y sus pruebas se distribuyen bajo la [licencia MIT](LICENSE). Conserva el aviso de autoría y la licencia al copiar el software o partes sustanciales de él.
+- Los documentos originales en Markdown, las plantillas CSV y los datos de ejemplo se distribuyen bajo [CC BY 4.0](LICENSE-DOCS). Cita al autor, enlaza la fuente y la licencia e indica los cambios realizados.
+
+Ejemplo de atribución para una adaptación de los materiales
+
+> Adaptado de [vciso-toolkit](https://github.com/NecronoiD/vciso-toolkit), de Óscar Calvo Moldes, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cambios realizados — [describe los cambios].
+
+Las referencias de terceros mantienen sus propias condiciones.
