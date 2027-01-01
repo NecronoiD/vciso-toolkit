@@ -2,11 +2,23 @@
 
 Tres plantillas para llevar un riesgo desde la primera conversación con dirección hasta la comprobación del resultado. El ejemplo ficticio sigue a una pyme que depende de su sistema de facturación.
 
+## Prueba una reunión completa
+
+Ejecuta este ejemplo desde la raíz con Python 3.10 o posterior. Funciona sin conexión y solo lee el CSV.
+
+```sh
+python comite.py ejemplos/comite.csv --as-of 2026-03-06
+```
+
+El resultado son tres avisos para cuatro riesgos. R-01 necesita una decisión, R-02 tiene una acción vencida y R-03 requiere revisar una aceptación. R-04 ya tiene evidencia de cierre. Compara la salida con el [acta y la segunda prueba](ejemplos/acta.md).
+
 ## Cómo usarlo
 
 1. Copia el [registro de riesgos](riesgos.csv) a un espacio privado. Describe qué podría pasar, qué proceso se detendría y qué evidencia tienes. Asigna un responsable de negocio.
 2. Prepara una [decisión](decision.md) cuando haga falta presupuesto, un cambio de alcance o aceptar un riesgo. Indica quién tiene autoridad para decidir y cuándo se revisará.
 3. Lleva el [informe mensual](informe.md) a la reunión de dirección. Dedica los primeros diez minutos a los cambios, diez a las decisiones y cinco a confirmar responsables y fechas.
+
+Consulta la [guía de entrevista y priorización](guia.md). Ejecuta `python comite.py riesgos.csv` sobre una copia privada para preparar la agenda de hoy. Conserva la cabecera, usa fechas AAAA-MM-DD y guarda el fichero como CSV UTF-8 con comas. El programa devuelve 0 si no hay avisos, 1 si hay asuntos pendientes y 2 si el registro es inválido. Solo comprueba los datos consignados. El comité valida su contenido.
 
 ## Ejemplo de seguimiento
 

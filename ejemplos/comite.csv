@@ -1,0 +1,5 @@
+id,proceso,escenario,evidencia,tolerancia,responsable,estado,accion,fecha_limite,decision,revision
+R-01,Facturación,Interrupción de 5 h,DR-01,4 h,Finanzas,Abierto,Formar suplente y repetir ensayo,2026-03-15,D-01,2026-04-15
+R-02,Compras,Cambio de cuenta sin verificar,CALL-02,Doble validación,Compras,En tratamiento,Ensayar segunda validación,2026-03-01,D-02,2026-04-01
+R-03,Atención,Demora del canal secundario,ACTA-03,Un día,Operaciones,Aceptado,,,D-03,2026-03-05
+R-04,Altas,Accesos sin propietario,ACC-04,Cero cuentas huérfanas,TI,Cerrado,,,D-04,
